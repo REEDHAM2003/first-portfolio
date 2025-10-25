@@ -22,7 +22,7 @@
     <section class="hero mt-20 text-center py-16">
         <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Profile Photo" class="w-40 h-40 mx-auto rounded-full border-4 border-indigo-600 mb-4">
         <h2 class="text-4xl font-bold">Hello, I'm Reedham 👋</h2>
-        <p class="text-lg mt-4">ECE Engineer | Project Manager Intern | Python & IoT Enthusiast</p>
+        <p class="text-lg mt-4">ECE Engineer | Project Manager Intern | Python & AI Enthusiast</p>
         <div class="mt-6">
             <a href="/download-resume" class="px-6 py-3 rounded-xl hover:bg-indigo-700 transition">
                 Download My Resume
@@ -31,22 +31,29 @@
     </section>
 
     <!-- About Section -->
-    <section class="container mx-auto py-12 px-6 grid md:grid-cols-2 gap-8">
-        <div class="card">
+    <section class="container mx-auto py-12 px-6">
+        <div class="card max-w-4xl mx-auto p-8">
             <h3 class="text-2xl font-semibold text-indigo-600 mb-3">About Me</h3>
-            <p>
-                I’m an ECE student passionate about automation, IoT systems, and smart factory innovation.
-                Currently interning at Teceze, I focus on technical project management and automation using Python and Power BI.
+            <p class="text-lg">
+               Dynamic Project Coordinator and AI Automation Enthusiast with hands-on experience in data analytics, workflow automation, and multi-agent AI systems. I am skilled in Python, SQL, Power BI, and CrewAI, with strong foundations in IoT and data-driven project management. Passionate about integrating automation into business processes and scaling AI-driven solutions for real-world use cases. 
             </p>
         </div>
+    </section>
 
-        <div class="card">
+    <!-- Skills Section -->
+    <section class="container mx-auto py-12 px-6">    
+        <div class="card max-w-4xl mx-auto p-8">
             <h3 class="text-2xl font-semibold text-indigo-600 mb-3">Skills</h3>
-            <ul class="list-disc list-inside">
-                <li>Python, SQL, Power BI</li>
-                <li>IoT Systems, Arduino, Raspberry Pi</li>
-                <li>Automation & Data Analytics</li>
-                <li>Project Coordination & Reporting</li>
+            <ul class="list-disc list-inside text-lg space-y-2">
+                <li>Programming language: Python
+                    <ul class="ml-8 list-none">
+                        <li>Libraries: Pandas, NumPy, Matplotlib</li>
+                    </ul>
+                </li>
+                <li>Frameworks: CrewAI, Flask, Pyspark</li>
+                <li>Cloud: AWS</li>
+                <li>Database: MySQL, PostgreSQL</li>
+                <li>Other: PowerBI, Microsoft Excel, ServiceNow, Jira, KPI Visualization </li>
             </ul>
         </div>
     </section>
