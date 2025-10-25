@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reedham Maisuriya | Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="py-4 fixed w-full top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center px-6">
+            <h1 class="text-2xl font-bold text-indigo-600">Reedham Maisuriya</h1>
+            <a href="#contact" class="hover:text-indigo-600 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero mt-20 text-center py-16">
+        <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Profile Photo" class="w-40 h-40 mx-auto rounded-full border-4 border-indigo-600 mb-4">
+        <h2 class="text-4xl font-bold">Hello, I'm Reedham 👋</h2>
+        <p class="text-lg mt-4">ECE Engineer | Project Manager Intern | Python & IoT Enthusiast</p>
+        <div class="mt-6">
+            <a href="/download-resume" class="px-6 py-3 rounded-xl hover:bg-indigo-700 transition">
+                Download My Resume
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="container mx-auto py-12 px-6 grid md:grid-cols-2 gap-8">
+        <div class="card">
+            <h3 class="text-2xl font-semibold text-indigo-600 mb-3">About Me</h3>
+            <p>
+                I’m an ECE student passionate about automation, IoT systems, and smart factory innovation.
+                Currently interning at Teceze, I focus on technical project management and automation using Python and Power BI.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 class="text-2xl font-semibold text-indigo-600 mb-3">Skills</h3>
+            <ul class="list-disc list-inside">
+                <li>Python, SQL, Power BI</li>
+                <li>IoT Systems, Arduino, Raspberry Pi</li>
+                <li>Automation & Data Analytics</li>
+                <li>Project Coordination & Reporting</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="container mx-auto py-12 px-6">
+        <h3 class="text-3xl font-bold text-indigo-600 mb-6 text-center">Projects</h3>
+        <div class="projects">
+            <!-- Example Project Card -->
+            <a href="https://github.com/yourusername/project1" target="_blank" class="card">
+                <h4 class="text-xl font-semibold mb-2">Project 1</h4>
+                <p>Python Automation System for Data Analysis.</p>
+            </a>
+
+            <a href="https://github.com/yourusername/project2" target="_blank" class="card">
+                <h4 class="text-xl font-semibold mb-2">Project 2</h4>
+                <p>IoT-based Smart Factory Monitoring System.</p>
+            </a>
+
+            <a href="https://github.com/yourusername/project3" target="_blank" class="card">
+                <h4 class="text-xl font-semibold mb-2">Project 3</h4>
+                <p>Piezoelectric Footstep Energy Harvesting System.</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-12">
+        <div class="container mx-auto text-center">
+            <h3 class="text-3xl font-bold mb-6">Contact Me</h3>
+            <p class="text-lg">📞 +91 9662668403</p>
+            <p class="text-lg">📧 reedhammmaisuriya@gmail.com</p>
+            <p class="mt-3">
+                <a href="https://linkedin.com" target="_blank">
+                    LinkedIn Profile
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <footer class="text-center py-4">
+        © 2025 Reedham Maisuriya | Built with 💻 Flask & Tailwind
+    </footer>
+
+</body>
+</html>

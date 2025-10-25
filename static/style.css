@@ -1,0 +1,78 @@
+/* General Body */
+body {
+    scroll-behavior: smooth;
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+nav {
+    background-color: #1f1f1f;
+}
+
+nav a {
+    color: #e0e0e0;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #8b5cf6;
+    transition: 0.3s;
+}
+
+/* Hero Section */
+.hero h2, .hero p {
+    color: #e0e0e0;
+}
+
+.hero a {
+    background-color: #8b5cf6;
+    color: #fff;
+}
+
+.hero a:hover {
+    background-color: #7c3aed;
+}
+
+/* Cards */
+.card {
+    background-color: #1f1f1f;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+    transition: transform 0.3s, box-shadow 0.3s, cursor 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(139,92,246,0.7);
+    cursor: url('https://cdn.jsdelivr.net/gh/reiinakano/cursor-effects/magic-wand.cur'), auto;
+}
+
+/* Project Section */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Contact Section */
+#contact {
+    background-color: #1f1f1f;
+    color: #e0e0e0;
+}
+
+#contact a {
+    color: #8b5cf6;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    color: #888888;
+}
